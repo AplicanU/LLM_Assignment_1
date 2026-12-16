@@ -1,0 +1,10 @@
+step,docs,pages,words,chars,pages_removed,words_removed
+0. raw extraction,7,2325,602949,4110183,0,0
+1. header/footer removal,7,2325,593073,4017136,0,9876
+2. table-of-contents filter,7,2299,570577,3926537,26,22496
+3. cross-doc boilerplate blocks,7,2299,569589,3920613,0,988
+4. page length filter (<50 words),7,2227,568066,3909433,72,1523
+5. exact dedup (SHA-256),7,2212,564703,3886461,15,3363
+6. near-dup dedup (MinHash J>=0.85),7,2203,562717,3871628,9,1986
+7. language filter (langdetect),7,2200,562392,3868822,3,325
+8. doc length filter (<2000 words),7,2200,562392,3868822,0,0

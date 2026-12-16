@@ -1,0 +1,6 @@
+.venv/
+raw_pdfs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+outputs/

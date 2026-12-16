@@ -1,0 +1,6 @@
+pymupdf==1.24.10
+datasketch==1.6.5
+langdetect==1.0.9
+pandas==2.2.3
+tokenizers==0.20.3
+huggingface_hub==0.26.2
