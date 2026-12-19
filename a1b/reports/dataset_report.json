@@ -1,0 +1,182 @@
+{
+ "raw_pairs": 161,
+ "after_schema": 161,
+ "removed_short": [],
+ "removed_duplicates": [],
+ "final_pairs": 161,
+ "flag_over_3_sentences": [],
+ "flag_verbatim": [],
+ "flag_low_grounding": [
+  [
+   "Which risk responses remove a vulnerability completely without sacrificing functionality?",
+   0.38
+  ],
+  [
+   "Compare deploying patches quickly with testing them thoroughly before rollout.",
+   0.44
+  ],
+  [
+   "Which asset characteristics should an organization inventory to support patching decisions?",
+   0.47
+  ],
+  [
+   "Why does routine patching so often get postponed, and what is the consequence?",
+   0.41
+  ],
+  [
+   "Which factors should drive the priority assigned to a security incident?",
+   0.3
+  ],
+  [
+   "Apart from regulatory compliance, what does an organization gain by building a formal incident response capability?",
+   0.28
+  ],
+  [
+   "Why does NIST recommend keeping all host clocks synchronized for incident analysis?",
+   0.38
+  ],
+  [
+   "Compare two ways of filtering incident indicators: dropping insignificant categories versus showing only the most significant ones.",
+   0.46
+  ],
+  [
+   "What qualifies as a computer security incident? Give some examples.",
+   0.49
+  ],
+  [
+   "Explain the structure of a sudoers authorization rule.",
+   0.47
+  ],
+  [
+   "Is it a good idea to use the ALL keyword in sudoers rules?",
+   0.48
+  ],
+  [
+   "Why must the polling interval be shortened when chrony uses hardware timestamping?",
+   0.46
+  ],
+  [
+   "In USBGuard, what is the difference between blocking and rejecting a device?",
+   0.42
+  ],
+  [
+   "Is unattended-upgrades enough to keep a large Ubuntu fleet patched, or do I need something like Landscape?",
+   0.39
+  ],
+  [
+   "If a directive is set both in an Apache2 virtual host and in the server defaults, which one wins?",
+   0.43
+  ]
+ ],
+ "top_templates": [
+  [
+   "how do",
+   20,
+   0.124
+  ],
+  [
+   "how can",
+   12,
+   0.075
+  ],
+  [
+   "what is",
+   12,
+   0.075
+  ],
+  [
+   "how does",
+   6,
+   0.037
+  ],
+  [
+   "why does",
+   5,
+   0.031
+  ],
+  [
+   "what are",
+   4,
+   0.025
+  ],
+  [
+   "what does",
+   4,
+   0.025
+  ],
+  [
+   "can i",
+   3,
+   0.019
+  ]
+ ],
+ "flag_templates_over_20pct": [],
+ "distinct_templates": 96,
+ "coverage": {
+  "nist_sp800-40r4_patch_management": {
+   "factual": 9,
+   "comparative": 4,
+   "procedural": 2
+  },
+  "nist_sp800-61r2_incident_handling": {
+   "factual": 11,
+   "procedural": 6,
+   "comparative": 4
+  },
+  "rhel9_configuring_and_managing_networking": {
+   "factual": 9,
+   "procedural": 13,
+   "comparative": 3
+  },
+  "rhel9_configuring_basic_system_settings": {
+   "procedural": 8,
+   "factual": 8,
+   "comparative": 4
+  },
+  "rhel9_managing_storage_devices": {
+   "comparative": 6,
+   "factual": 7,
+   "procedural": 7
+  },
+  "rhel9_security_hardening": {
+   "procedural": 11,
+   "comparative": 3,
+   "factual": 8
+  },
+  "ubuntu_server_guide": {
+   "comparative": 9,
+   "factual": 17,
+   "procedural": 12
+  }
+ },
+ "qtype_totals": {
+  "factual": 69,
+  "comparative": 33,
+  "procedural": 59
+ },
+ "response_words": {
+  "min": 32,
+  "mean": 46.0,
+  "max": 70
+ },
+ "max_shared_run_words": 11,
+ "mean_grounding": 0.638,
+ "tokens_per_pair_raw": {
+  "tokenizer": "Qwen/Qwen2.5-1.5B-Instruct",
+  "min": 51,
+  "mean": 76.4,
+  "max": 125,
+  "total": 12300
+ },
+ "split": {
+  "seed": 42,
+  "train": 129,
+  "eval": 32,
+  "stratified_by": "source_doc"
+ },
+ "spot_check": {
+  "sampled": 15,
+  "ok": 12,
+  "fixed": 3
+ }
+}

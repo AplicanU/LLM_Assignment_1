@@ -1,0 +1,17 @@
+{
+ "When should a lessons learned meeting take place after an incident, and who should attend?": "OK: timing (within several days), attendees (all involved parties) and optional periodic review of lesser incidents all match p48.",
+ "Which risk responses remove a vulnerability completely without sacrificing functionality?": "OK: restates p10's 'only forms of risk response that can completely eliminate the vulnerabilities without removing functionality'. Low lexical grounding (0.38) is paraphrase.",
+ "Explain the structure of a sudoers authorization rule.": "OK: format, % for groups, omitted run-as means root, and argument restriction all match p58.",
+ "What subnet mask does NetworkManager apply if I enter a static address without one?": "OK: /32 for IPv4 and /64 for IPv6 match p15. The advice to use CIDR mirrors the page's instruction.",
+ "In a tc htb class, what do the rate and ceil parameters and the classid mean?": "OK: 1 Mbit/s rate, 2 Mbit/s ceil and the 1:100 classid breakdown match p341. 'Burst to' is a fair paraphrase of 'upper limit'.",
+ "What qualifies as a computer security incident? Give some examples.": "OK: definition and all four examples match the FAQ on p75, in own words.",
+ "How should incident handlers document an incident while it is still in progress?": "OK: timestamps, dated and signed documents, two-person teams and use as legal evidence all match p40-41.",
+ "What does the Unattended-Upgrade::Postpone-Wait-Time option control?": "OK: matches the 'Prompt duration' paragraph on p467.",
+ "Which skills should we look for when staffing a computer security incident response team?": "FIXED: the first version added 'problem solving' and said soft skills 'matter just as much', neither of which is on p29. Rewritten to the page's wording (critical thinking, teamwork and communication 'also needed').",
+ "What is the difference between -Djava.security.properties= and -Djava.security.properties== when starting a Java app?": "OK: append vs override and security.overridePropertiesFile=false match p981.",
+ "How does SCAP Workbench compare with the oscap command-line tool?": "OK: GUI, local or remote scan, remediation, reports, and limited functionality vs oscap all match p60.",
+ "What separates proactive patching from reactive patching?": "OK: definitions and the 'on the organization's schedule' consequence match p15.",
+ "Compare deploying patches quickly with testing them thoroughly before rollout.": "OK: the speed vs testing trade-off, staff resources and 'might still miss problems' all match p15.",
+ "Why does NIST recommend keeping all host clocks synchronized for incident analysis?": "FIXED: the first version said every source 'records the attack at the same moment', which misstates p40's point. The point is that logs show consistent timestamps. Rewritten.",
+ "How can two interfaces on one host use the same IP address with VRF?": "FIXED: the first version justified reuse by 'separate routing domain', a reason that is not on the cited page (p312). Rewritten to only the page's steps: a second VRF on table 1002, enp7s0 attached, same address and mask."
+}
